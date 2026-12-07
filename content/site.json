@@ -921,18 +921,18 @@
       "icon": "images/cutouts/wmxcudv62d4u6-ua6c.png",
       "images": [
         {
+          "src": "images/uploads/2026-12-07-ozlz5r.jpg",
+          "caption": "디테일 컷",
+          "opt": "images/uploads/2026-12-07-ozlz5r-v.webp",
+          "sm": "images/uploads/2026-12-07-ozlz5r-s.webp",
+          "optOf": "images/uploads/2026-12-07-ozlz5r.jpg"
+        },
+        {
           "src": "images/uploads/2026-12-07-gvlhbq.jpg",
           "caption": "",
           "opt": "images/uploads/2026-12-07-gvlhbq-v.webp",
           "sm": "images/uploads/2026-12-07-gvlhbq-s.webp",
           "optOf": "images/uploads/2026-12-07-gvlhbq.jpg"
-        },
-        {
-          "src": "images/uploads/2026-12-07-ozlz5r.jpg",
-          "caption": "",
-          "opt": "images/uploads/2026-12-07-ozlz5r-v.webp",
-          "sm": "images/uploads/2026-12-07-ozlz5r-s.webp",
-          "optOf": "images/uploads/2026-12-07-ozlz5r.jpg"
         },
         {
           "src": "images/uploads/2026-12-07-g8fqbc.jpg",
