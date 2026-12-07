@@ -910,6 +910,47 @@
       "thumb": "images/thumbs/wmvfedklimqv8-h5ju.webp",
       "thumbOf": "images/cutouts/wmvfedklimqv8-7ay9.png",
       "iconOrig": "images/uploads/2026-10-19-n0bu4y.png"
+    },
+    {
+      "id": "wmxcudv62d4u6",
+      "title": "방문객",
+      "year": "2026",
+      "medium": "도자, 칸탈선, 수금",
+      "size": "W590xD360xH1750mm",
+      "desc": "나를 방문해 주던 친구들이 있다.",
+      "icon": "images/cutouts/wmxcudv62d4u6-ua6c.png",
+      "images": [
+        {
+          "src": "images/uploads/2026-12-07-gvlhbq.jpg",
+          "caption": "",
+          "opt": "images/uploads/2026-12-07-gvlhbq-v.webp",
+          "sm": "images/uploads/2026-12-07-gvlhbq-s.webp",
+          "optOf": "images/uploads/2026-12-07-gvlhbq.jpg"
+        },
+        {
+          "src": "images/uploads/2026-12-07-ozlz5r.jpg",
+          "caption": "",
+          "opt": "images/uploads/2026-12-07-ozlz5r-v.webp",
+          "sm": "images/uploads/2026-12-07-ozlz5r-s.webp",
+          "optOf": "images/uploads/2026-12-07-ozlz5r.jpg"
+        },
+        {
+          "src": "images/uploads/2026-12-07-g8fqbc.jpg",
+          "caption": "",
+          "opt": "images/uploads/2026-12-07-g8fqbc-v.webp",
+          "sm": "images/uploads/2026-12-07-g8fqbc-s.webp",
+          "optOf": "images/uploads/2026-12-07-g8fqbc.jpg"
+        }
+      ],
+      "scale": 2.8,
+      "x": 0.3351,
+      "y": 0.5158,
+      "cutout": true,
+      "thumb": "images/thumbs/wmxcudv62d4u6-bv3i.webp",
+      "thumbOf": "images/cutouts/wmxcudv62d4u6-ua6c.png",
+      "iconOrig": "images/uploads/2026-12-07-ejpxxp.png",
+      "scaleMode": "manual",
+      "type": "조형"
     }
   ],
   "cv": [
